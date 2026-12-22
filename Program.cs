@@ -6,7 +6,13 @@ class Program
     static long Factorial(int n)
     {
         // TODO: напишите решение здесь
-        return 0;
+        long result = 1;
+        for (int factor = 2; factor <= n; factor++)
+        {
+            result = checked(result * factor);
+        }
+
+        return result;
     }
 
     static void Main()
